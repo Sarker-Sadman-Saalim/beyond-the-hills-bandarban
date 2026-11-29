@@ -54,7 +54,7 @@ Licences come from that deck's own credits slide. These fill gaps your uploads d
 | `Chakma.jpg` | `s04/chakma.jpg` and `s12/chakma-people.jpg` | 4 and 12 | Slide 4 caption moved to the right so it doesn't cover the face |
 | `sagrai festival.jpg` | `s05/sangrai.jpg` | 5 | |
 | `Jolkheli Festival.jpg` | `s05/jolkheli.jpg` | 5 | |
-| `Stilt Home.jpg` | `s06/mro-house.jpg` | 6 | Low resolution (547 px), slightly soft at full height |
+| `bandarban-machang-ghor-270422-01.jpg` | `s06/mro-house.jpg` | 6 | Higher-resolution replacement for `Stilt Home.jpg` |
 | `Rignai and Risha.jpg` | `s06/tripura-weaving.jpg` | 6 | |
 | `Cheraw Dance.jpg` | `s06/bawm-cherao.jpg` | 6 | |
 | `Pinon Hadi.jpg` | `s06/chakma-heritage.jpg` | 6 | |
