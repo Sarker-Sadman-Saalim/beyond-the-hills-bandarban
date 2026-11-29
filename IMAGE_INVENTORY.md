@@ -9,7 +9,7 @@ Legend — **Role**: H = hero / dominant · S = supporting · I = inset · B = b
 
 | # | Original filename | What it shows | Slide | Role | Saved as | Crop / focal point |
 |---|---|---|---|---|---|---|
-| 1 | `927982733_…_n.jpg` | Women harvesting jhum rice with baskets on a hillside | 12 (Reality 03) | S | `s12/jhum-rice-harvest.jpg` | 40% 45%: keeps both faces & baskets |
+| 1 | `927982733_…_n.jpg` | Women harvesting jhum rice with baskets on a hillside | 12 (Misconception 03, everyday life) | S | `s12/jhum-rice-harvest.jpg` | 40% 45%: keeps both faces & baskets |
 | 2 | `928255033_…_n.jpg` | Golden Temple: carved arches & standing Buddhas | 7 | S (framed) | `s07/golden-temple-detail.jpg` | centred |
 | 3 | `933495032_…_n.jpg` | Mundi noodle-soup table, top-down | 10 | H (tall strip) | `s10/mundi-table.jpg` | centred |
 | 4 | `933871964_…_n.jpg` | Bamboo raft in a green hill-river gorge (probably Debotakhum, Rowangchhari; **please check**) | 3 (river) | H | `s03/hill-river-gorge.jpg` | 55% 60%: raft stays in frame |
@@ -21,7 +21,7 @@ Legend — **Role**: H = hero / dominant · S = supporting · I = inset · B = b
 | 10 | `937043897_…_n.jpg` | Cascading waterfall in Nafakhum country (photo by Razequl Zibon) | 9 | I | `s09/nafakhum-cascade.jpg` | 55% 55% |
 | 11 | `937597722_…_n.jpg` | Jhum fields cut into a steep hillside, field hut | 3 (jhum) | S | `s03/jhum-terraced-slope.jpg` | 60% 62%: hut & strips visible |
 | 12 | `938461096_…_n.jpg` | Golden Temple, aerial view | 7 | H | `s07/golden-temple-aerial.jpg` | 50% 45% |
-| 13 | `bamboo_shoots_banshkurul_1.jpg` | Bundles of bamboo shoots at a market | 12 (Reality 02, markets) | S | `s12/bamboo-shoot-market.jpg` | centred |
+| 13 | `bamboo_shoots_banshkurul_1.jpg` | Bundles of bamboo shoots at a market | 12 (Stereotype 02, busy markets) | S | `s12/bamboo-shoot-market.jpg` | centred |
 | 14 | `Bandarban_Illustrated_Map.jpg` | Group's illustrated district map | 2 | H (animated) | `s02/bandarban-illustrated-map.jpg` | full, uncropped |
 | 15 | `-Hwm4Dke…GyZ.jpg` | U. K. Ching honoured in Dhaka, 3 Jan 2009 (The Daily Star) | 11 | S (archival) | `s11/uk-ching-honoured-2009.jpg` | full; embedded caption kept |
 | 16 | `nilgiri-mountains-at-bandarban-bangladesh.jpg` | Nilgiri hilltop resort | 8 | H | `s08/nilgiri.jpg` | 60% 50% |
@@ -62,6 +62,6 @@ Licences come from that deck's own credits slide. These fill gaps your uploads d
 | `assets/img/s09/thanchi.jpg` | Thanchi bazar / boat ghat | 9 |
 | `assets/img/s09/remakri.jpg` | Remakri: boats on the Sangu | 9 |
 | `assets/img/s10/pajon.jpg` | Pajon mixed-vegetable curry (square) | 10 |
-| `assets/img/s12/school.jpg` | Students / a school in Bandarban | 12 |
+| `assets/img/s12/chakma-people.jpg` | Chakma people in traditional dress (wide) | 12 (Stereotype 01) |
 
 Press **H** during the presentation to hide the "Photo needed" labels if you present before these are added.
