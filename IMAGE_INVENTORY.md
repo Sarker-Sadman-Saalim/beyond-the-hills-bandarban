@@ -42,26 +42,26 @@ Licences come from that deck's own credits slide. These fill gaps your uploads d
 | `s09/route-map-geoboundaries.jpg` | Group-made district map with landmark route | 9 (route) | Group-made; boundaries from geoBoundaries, CC BY 4.0 |
 | `s10/nappi.jpg` | Fermented fish paste (ngapi/nappi), illustrative | 10 | Uthantofburma / Wikimedia Commons, CC BY-SA 3.0 |
 
-## C. Photos still needed (the slide shows a labelled empty frame until you add them)
+## C. Photos added from the group's second batch (named files)
 
-| Drop file here | What to photograph / find | Slide |
-|---|---|---|
-| `assets/img/s04/marma.jpg` | Marma people in traditional dress (portrait-ish) | 4 |
-| `assets/img/s04/mro.jpg` | Mro village or people (landscape) | 4 |
-| `assets/img/s04/tripura.jpg` | Tripura community (square) | 4 |
-| `assets/img/s04/bawm.jpg` | Bawm community (square) | 4 |
-| `assets/img/s04/chakma.jpg` | Chakma community (very wide) | 4 |
-| `assets/img/s05/thami-angi.jpg` | Marma women in thami & angi (portrait) | 5 |
-| `assets/img/s05/sangrai.jpg` | Sangrai festival (landscape) | 5 |
-| `assets/img/s05/jolkheli.jpg` | Jolkheli water-splashing (landscape) | 5 |
-| `assets/img/s06/mro-house.jpg` | Mro stilt house / machang ghar (portrait) | 6 |
-| `assets/img/s06/tripura-weaving.jpg` | Tripura Rignai/Risha weaving (landscape) | 6 |
-| `assets/img/s06/bawm-cherao.jpg` | Bawm Cherao bamboo dance (landscape) | 6 |
-| `assets/img/s06/chakma-heritage.jpg` | Chakma Pinon-Hadi or Bizu (very wide) | 6 |
-| `assets/img/s08/chimbuk.jpg` | Chimbuk Hill viewpoint (landscape) | 8 |
-| `assets/img/s09/thanchi.jpg` | Thanchi bazar / boat ghat | 9 |
-| `assets/img/s09/remakri.jpg` | Remakri: boats on the Sangu | 9 |
-| `assets/img/s10/pajon.jpg` | Pajon mixed-vegetable curry (square) | 10 |
-| `assets/img/s12/chakma-people.jpg` | Chakma people in traditional dress (wide) | 12 (Stereotype 01) |
+| Original filename | Saved as | Slide | Note |
+|---|---|---|---|
+| `sangu river.jpg` | `s03/sangu-river-aerial.jpg` | 3 (river hero) | Replaces `hill-river-gorge.jpg` (file kept, no longer used) |
+| `marma women wearing thami.jpg` | `s04/marma.jpg` and `s05/thami-angi.jpg` | 4 and 5 | Same photo, two crops: pot dancers (4), fan dancers (5) |
+| `Mro.jpg` | `s04/mro.jpg` | 4 | Mro man with a plung |
+| `Tripura.jpg` | `s04/tripura.jpg` | 4 | |
+| `Bawm.jpg` | `s04/bawm.jpg` | 4 | |
+| `Chakma.jpg` | `s04/chakma.jpg` and `s12/chakma-people.jpg` | 4 and 12 | Slide 4 caption moved to the right so it doesn't cover the face |
+| `sagrai festival.jpg` | `s05/sangrai.jpg` | 5 | |
+| `Jolkheli Festival.jpg` | `s05/jolkheli.jpg` | 5 | |
+| `Stilt Home.jpg` | `s06/mro-house.jpg` | 6 | Low resolution (547 px), slightly soft at full height |
+| `Rignai and Risha.jpg` | `s06/tripura-weaving.jpg` | 6 | |
+| `Cheraw Dance.jpg` | `s06/bawm-cherao.jpg` | 6 | |
+| `Pinon Hadi.jpg` | `s06/chakma-heritage.jpg` | 6 | |
+| `Remakri.jpg` | `s09/remakri.jpg` | 9 | |
+| `Pajon.webp` | `s10/pajon.jpg` | 10 | Converted to JPG |
+| `Students.jpg` | `s12/students-classroom.jpg` | 12 (Misconception 03) | Replaces `jhum-rice-harvest.jpg` (file kept, no longer used) |
+| `Chimbuk.jpg` | `s08/chimbuk.jpg` | 8 | Green hill slopes |
+| `thanchi.jpg` | `s09/thanchi.jpg` | 9 | Rocky stream & cascade |
 
-Press **H** during the presentation to hide the "Photo needed" labels if you present before these are added.
+All photo slots are now filled.
