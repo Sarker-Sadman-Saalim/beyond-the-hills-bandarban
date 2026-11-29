@@ -1,0 +1,21 @@
+# Image credits & sources
+
+Only sources that are actually known are listed. Photos marked "source unknown" were gathered online by the group, and no attribution has been made up for them. Please add the real source if you find it.
+
+## Known credits / licences
+- **Nilachal**: Moheen Reeyad / Wikimedia Commons, CC BY-SA 4.0
+- **Boga Lake**: Mazharul Sabuz / Wikimedia Commons, CC BY-SA 4.0
+- **Nafakhum waterfall (slide 9 hero)**: Nripo Khan / Wikimedia Commons, CC BY-SA 4.0
+- **Monsoon clouds, Keokradong**: Shamim2838 / Wikimedia Commons, CC BY-SA 4.0
+- **Nappi / ngapi (fermented fish paste)**: Uthantofburma / Wikimedia Commons, CC BY-SA 3.0
+- **District route map (slide 9)**: made by the group; boundaries from geoBoundaries, CC BY 4.0
+- **Illustrated map (slide 2)**: supplied by the group
+- **Nafakhum cascade (slide 9 inset)**: Razequl Zibon (credit printed on the photo)
+- **U. K. Ching Marma portrait**: risingbd.com (per the group's earlier deck)
+- **U. K. Ching honoured, 3 Jan 2009**: photo courtesy The Daily Star (caption printed on the image)
+
+## Source unknown (gathered online by the group)
+Hilltop above the clouds (slide 1) · hill-river gorge (slide 3) · jhum terraced slope (slide 3) · Golden Temple aerial & detail (slide 7) · Nilgiri (slide 8) · mundi table, bamboo chicken, bamboo shoots (slide 10) · bamboo-shoot market, jhum harvest, sunset mist (slide 12)
+
+## Facts & figures
+Taken from the group's speech and earlier deck: BBS Population & Housing Census 2022; Banglapedia (Bandarban District, Sangu River, CHT Peace Accord 1997); Bandarban District Portal; Bangladesh Parjatan Corporation; The Daily Star (25 Jul 2014, U. K. Ching); TBS, UNB, bdnews24 (2022–2025 travel-ban timeline); Dhaka Tribune (mundi). The Chimbuk elevation (~2,500 ft) and the Pajon description are general references; check them before the talk if your instructor asks for sources.
