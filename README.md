@@ -10,15 +10,16 @@ Open the GitHub Pages link (or `index.html`) and press **F** for full screen.
 
 | Key | Action |
 |---|---|
-| → · Space · PageDown · Enter | Next reveal, then the next slide |
-| ← · PageUp · Backspace | Previous reveal |
+| → · Space · PageDown · Enter | Next slide; its photos & text then appear by themselves |
+| ← · PageUp · Backspace | Previous slide |
+| A | Switch between auto-play and one-click-per-reveal |
 | Shift + → / ← | Jump a whole slide |
 | O / Esc | Overview of all slides |
 | H | Hide/show "Photo needed" labels |
 | B or . | Black screen |
 | ? | Help |
 
-Wireless clickers work too (they send PageDown/PageUp). Each slide has several reveal steps, and the dots next to the slide number show how many are left. Link to a specific slide with `#7` or a specific step with `#7.2`.
+Wireless clickers work too (they send PageDown/PageUp). One click per slide: the slide's reveals then play automatically (speed is `autoPace` in `js/config.js`). The only extra click is the closing quote on slide 12. The dots next to the slide number show the reveal progress. Link to a specific slide with `#7` or a specific step with `#7.2`.
 
 | Speaker | Slides |
 |---|---|

@@ -17,5 +17,13 @@ window.DECK_CONFIG = {
   /* true  = show "Photo needed" labels on empty photo frames
      false = hide the labels (clean look for the live talk).
      You can also toggle this live with the H key.            */
-  showPhotoHints: true
+  showPhotoHints: true,
+
+  /* true  = one click per slide; the slide's photos & text then
+           appear by themselves, one after another.
+     false = one click per photo/text reveal.
+     Toggle live with the A key.                                 */
+  autoPlay: true,
+  /* milliseconds between automatic reveals                      */
+  autoPace: 1150
 };

@@ -147,18 +147,52 @@
     history.replaceState(null, '', `#${cur + 1}${step ? '.' + step : ''}`);
   }
 
-  function go(i, st = 0) {
+  /* ---------- auto-play ----------
+     One click per slide: the slide's reveals then play by themselves.
+     A step containing [data-hold] waits for its own click (e.g. the finale).
+     Press A to switch to manual click-per-reveal mode and back. */
+  const holds = slides.map(s => new Set(
+    [...s.querySelectorAll('[data-hold]')].map(e => +e.dataset.step || 0)));
+  const storedAuto = localStorage.getItem('bth-auto');
+  let auto = storedAuto === null ? CFG.autoPlay !== false : storedAuto === '1';
+  let timer = null;
+  const pace = () => +(slides[cur].dataset.pace || CFG.autoPace || 1150);
+  function stopAuto() { clearTimeout(timer); timer = null; }
+  function runAuto(first) {
+    stopAuto();
+    if (!auto || STATIC) return;
+    if (step >= maxStep[cur] || holds[cur].has(step + 1)) return;
+    timer = setTimeout(() => { step++; render(); runAuto(false); }, pace() + (first ? 500 : 0));
+  }
+  // the next step that needs a click on this slide (or null)
+  const nextHold = () => [...holds[cur]].filter(h => h > step).sort((a, b) => a - b)[0] ?? null;
+
+  function go(i, st = 0, play = true) {
     cur = Math.max(0, Math.min(N - 1, i));
     step = Math.max(0, Math.min(maxStep[cur], st));
     render();
+    play ? runAuto(true) : stopAuto();
   }
   function next() {
+    if (auto) {
+      const h = nextHold();
+      if (h !== null) { step = h; render(); runAuto(false); }
+      else if (cur < N - 1) go(cur + 1, 0);
+      return;
+    }
     if (step < maxStep[cur]) { step++; render(); }
-    else if (cur < N - 1) go(cur + 1, 0);
+    else if (cur < N - 1) go(cur + 1, 0, false);
   }
   function prev() {
+    if (auto) {
+      const past = [...holds[cur]].filter(h => h <= step).sort((a, b) => b - a)[0];
+      if (past !== undefined) go(cur, past - 1, false);
+      else if (cur > 0) go(cur - 1, maxStep[cur - 1], false);
+      else go(0, 0);
+      return;
+    }
     if (step > 0) { step--; render(); }
-    else if (cur > 0) go(cur - 1, maxStep[cur - 1]);
+    else if (cur > 0) go(cur - 1, maxStep[cur - 1], false);
   }
 
   /* ---------- overview ---------- */
@@ -192,6 +226,13 @@
   const hints = stored === null ? CFG.showPhotoHints !== false : stored === '1';
   document.body.classList.toggle('clean', !hints);
 
+  function toast(msg) {
+    let t = document.getElementById('toast');
+    if (!t) { t = document.createElement('div'); t.id = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg; t.classList.add('on');
+    clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 1800);
+  }
+
   /* ---------- input ---------- */
   addEventListener('keydown', e => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
@@ -219,6 +260,10 @@
         localStorage.setItem('bth-hints', clean ? '0' : '1'); break;
       }
       case 'b': case 'B': case '.': blk.classList.toggle('on'); break;
+      case 'a': case 'A':
+        auto = !auto; localStorage.setItem('bth-auto', auto ? '1' : '0');
+        toast(auto ? 'Auto-play on — one click per slide' : 'Manual — one click per reveal');
+        auto ? runAuto(false) : stopAuto(); break;
     }
   });
   document.getElementById('bNext').onclick = next;
