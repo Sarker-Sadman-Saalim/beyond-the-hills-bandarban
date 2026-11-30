@@ -55,7 +55,7 @@ Licences come from that deck's own credits slide. These fill gaps your uploads d
 | `sagrai festival.jpg` | `s05/sangrai.jpg` | 5 | |
 | `Jolkheli Festival.jpg` | `s05/jolkheli.jpg` | 5 | |
 | `bandarban-machang-ghor-270422-01.jpg` | `s06/mro-house.jpg` | 6 | Higher-resolution replacement for `Stilt Home.jpg` |
-| `Rignai and Risha.jpg` | `s06/tripura-weaving.jpg` | 6 | |
+| `220c65b704117f33a9473d5e1cf31459.jpg` | `s06/tripura-weaving.jpg` | 6 | Tripura couple in Rignai & Risha (portrait, tall right-hand frame); replaces `Rignai and Risha.jpg` |
 | `Cheraw Dance.jpg` | `s06/bawm-cherao.jpg` | 6 | |
 | `Pinon Hadi.jpg` | `s06/chakma-heritage.jpg` | 6 | |
 | `Remakri.jpg` | `s09/remakri.jpg` | 9 | |
