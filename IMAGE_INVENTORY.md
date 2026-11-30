@@ -52,7 +52,7 @@ Licences come from that deck's own credits slide. These fill gaps your uploads d
 | `Tripura.jpg` | `s04/tripura.jpg` | 4 | |
 | `Bawm.jpg` | `s04/bawm.jpg` | 4 | |
 | `Chakma.jpg` | `s04/chakma.jpg` and `s12/chakma-people.jpg` | 4 and 12 | Slide 4 caption moved to the right so it doesn't cover the face |
-| `sagrai festival.jpg` | `s05/sangrai.jpg` | 5 | |
+| (pasted in chat) Sangrai procession, Bandarban 2024 | `s05/sangrai.jpg` | 5 | Banner: Marma Shilpi Gosthi, Bandarban; replaces `sagrai festival.jpg` |
 | `Jolkheli Festival.jpg` | `s05/jolkheli.jpg` | 5 | |
 | `bandarban-machang-ghor-270422-01.jpg` | `s06/mro-house.jpg` | 6 | Higher-resolution replacement for `Stilt Home.jpg` |
 | `220c65b704117f33a9473d5e1cf31459.jpg` | `s06/tripura-weaving.jpg` | 6 | Tripura couple in Rignai & Risha (portrait, tall right-hand frame); replaces `Rignai and Risha.jpg` |
