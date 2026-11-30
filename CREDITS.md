@@ -14,6 +14,9 @@ Only sources that are actually known are listed. Photos marked "source unknown" 
 - **U. K. Ching Marma portrait**: risingbd.com (per the group's earlier deck)
 - **U. K. Ching honoured, 3 Jan 2009**: photo courtesy The Daily Star (caption printed on the image)
 
+## Video
+- **Slide 1 background video** (`bandarban-hills-4k.mp4`): supplied by the group. The original filename (`17402465_3840_2160_60fps.mp4`) matches Pexels’ naming, so it is probably Pexels video 17402465. Please confirm and add the videographer’s name.
+
 ## Source unknown (gathered online by the group)
 Hilltop above the clouds (slide 1) · hill-river gorge (slide 3) · jhum terraced slope (slide 3) · Golden Temple aerial & detail (slide 7) · Nilgiri (slide 8) · mundi table, bamboo chicken, bamboo shoots (slide 10) · bamboo-shoot market, jhum harvest, sunset mist (slide 12) · Sangu River aerial (slide 3) · Marma, Mro, Tripura, Bawm, Chakma (slide 4) · thami, Sangrai, Jolkheli (slide 5) · stilt home, Rignai & Risha, Cherao, Pinon-Hadi (slide 6) · Remakri (slide 9) · Pajon (slide 10) · students classroom (slide 12) · Chimbuk (slide 8) · Thanchi stream (slide 9)
 

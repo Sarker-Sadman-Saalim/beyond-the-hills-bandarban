@@ -298,3 +298,16 @@
   const idle = window.requestIdleCallback || (f => setTimeout(f, 1200));
   idle(() => slides.forEach(hydrate));
 })();
+
+/* slide 1 background video: play only while slide 1 is showing */
+(() => {
+  const v = document.querySelector('.s01 .bgv');
+  if (!v) return;
+  const slide = v.closest('.slide');
+  const sync = () => {
+    if (slide.classList.contains('active')) { const p = v.play(); if (p) p.catch(() => {}); }
+    else v.pause();
+  };
+  new MutationObserver(sync).observe(slide, { attributes: true, attributeFilter: ['class'] });
+  sync();
+})();

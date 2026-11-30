@@ -65,3 +65,9 @@ Licences come from that deck's own credits slide. These fill gaps your uploads d
 | `thanchi.jpg` | `s09/thanchi.jpg` | 9 | Rocky stream & cascade |
 
 All photo slots are now filled.
+
+## E. Video
+
+| Original filename | Saved as | Slide | Note |
+|---|---|---|---|
+| `17402465_3840_2160_60fps.mp4` | `assets/video/bandarban-hills-4k.mp4` | 1 (background) | Original file, unchanged (4K, 59.94 fps, 18 s, no audio, 54 MB). Poster = first frame, `s01/video-poster.jpg`. Plays only while slide 1 is showing. |

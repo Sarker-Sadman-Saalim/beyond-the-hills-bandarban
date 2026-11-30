@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<link rel="preload" as="image" href="assets/img/s01/hilltop-above-clouds.jpg">
+<link rel="preload" as="image" href="assets/img/s01/video-poster.jpg">
 </head>
 <body>
 <!--
@@ -26,8 +26,11 @@
 
 <!-- 01 · BEYOND THE HILLS -->
 <section class="slide s01" data-speaker="1" data-title="Beyond the Hills">
-  <figure class="ph full kb par" style="--depth:-12px" data-src="assets/img/s01/hilltop-above-clouds.jpg" data-pos="55% 50%"
-          data-alt="Green hilltop with cottages under drifting clouds in Bandarban"></figure>
+  <figure class="ph full" data-src="assets/img/s01/video-poster.jpg" data-pos="50% 50%"
+          data-alt="Hilltop cottages above misty valleys in Bandarban"></figure>
+  <!-- background video: original 4K/60fps file, unchanged; poster = its first frame -->
+  <video class="bgv" src="assets/video/bandarban-hills-4k.mp4" poster="assets/img/s01/video-poster.jpg"
+         autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
   <div class="shade"></div>
 
   <div class="a coords rv" data-step="0" style="right:52px;top:120px;--d:.6s">22.19° N · 92.22° E — Chittagong Hill Tracts</div>
